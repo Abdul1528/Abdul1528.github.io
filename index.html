@@ -1,28 +1,71 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Abdul Gafur Sheik | Data Analyst</title>
-<meta name="description" content="Retail analytics, forecasting and AI projects by Abdul Gafur Sheik. Explore dashboards, live demos and code.">
+<title>Sheik Abdul Gafur | AI Analyst</title>
+<meta name="description" content="Retail analytics, forecasting and AI projects by Sheik Abdul Gafur. Explore dashboards, live demos and code.">
 <style>
 *{box-sizing:border-box}body{margin:auto;background:#faf9f4;color:#102f32;font:17px/1.6 Arial,sans-serif}main,nav,footer{width:min(1120px,90%);margin:auto}nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}nav{padding:22px 0;border-bottom:1px solid #ccd4cd;font-size:15px}nav b{background:#103b3a;color:white;padding:8px 12px;border-radius:50%}a{color:inherit;font-weight:bold;text-underline-offset:5px}nav a{text-decoration:none}a:hover{color:#b44821}header,article{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:72px 0}h1,h2,h3{line-height:1.04;letter-spacing:-.05em;margin:14px 0}h1{font-size:clamp(52px,6vw,86px)}h2{font-size:44px}h3{font-size:35px}small,.tools{font: bold 13px/1.6 monospace;color:#11685f}small{letter-spacing:.1em}p{color:#425959}button,.cta{cursor:pointer;border:none;font:bold 15px Arial;display:inline-block;text-decoration:none;border-radius:24px;background:#12675e;color:white;padding:14px 19px}button:hover,.cta:hover{background:#103536;color:white}.links{display:flex;gap:20px;align-items:center;flex-wrap:wrap;margin-top:22px;font-size:15px}
 figure{margin:0;background:#103536;color:white;padding:7%;border-radius:22px}figure small{color:#add9ca}figure strong{display:block;font-size:40px;letter-spacing:-2px}figure b{color:#ffaf79}#bars{display:flex;align-items:end;height:178px;gap:2%;background:repeating-linear-gradient(to top,#ffffff20 0 1px,transparent 1px 25%);margin:24px 0 34px}i{flex:1;background:#74c7b4;border-radius:5px 5px 0 0;position:relative}i:last-child{background:#ff985e}i span{position:absolute;top:100%;width:100%;text-align:center;font:12px/2 monospace}figcaption{font-size:13px;color:#d3e6e2}
 article{grid-template-columns:1.25fr 1fr;border-top:1px solid #ccd4cd;padding:48px 0}.shot{display:block;width:100%;border-radius:12px;border:1px solid #cad6d1;box-shadow:0 10px 30px #183f3914}.views{display:flex;gap:6px;margin-bottom:12px}.views button{background:#e2ece7;color:#103536;padding:10px 12px;font-size:14px}.views [aria-pressed=true]{background:#12675e;color:white}footer{padding:42px 0;border-top:1px solid #ccd4cd}footer h2{font-size:32px}
 @media(max-width:800px){header,article{grid-template-columns:1fr;padding:36px 0;gap:28px}article>div:first-child{order:2}nav{gap:10px;font-size:14px}h2{font-size:36px}figure strong{font-size:32px}#bars{height:130px}}
+
+section{border-top:1px solid #99aaa8;padding:48px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(265px,100%),1fr));gap:18px;margin-top:26px}
+.grid div{padding:22px;border-radius:14px;background:#e9efe9}
+.grid p{margin-bottom:0}
+.job{padding:20px 0;border-bottom:1px solid #98a9a850}
+.job p{margin:5px 0}
+#theme{padding:10px 16px}
+html.dark{color-scheme:dark}
+.dark body{background:#0e2023;color:#fff9ee}
+.dark p{color:#c7dbd7}
+.dark .grid div{background:#1b363a}
+.dark small,.dark .tools{color:#92decc}
+.dark a:hover{color:#ffbb91}
+.dark .cta,.dark #theme,.dark .views [aria-pressed=true]{background:#9be4d1;color:#102f32}
+@media(max-width:600px){nav{justify-content:center}nav b{display:none}nav a{padding:5px}h3{font-size:29px}}
 </style>
-<nav><b>AG</b><a href="#work">Projects</a><a href="https://github.com/Abdul1528">GitHub ↗</a><a href="https://www.linkedin.com/in/abdul-gafur-sheik/">LinkedIn ↗</a></nav>
+<nav><b>SG</b><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="https://github.com/Abdul1528">GitHub ↗</a><a href="https://www.linkedin.com/in/abdul-gafur-sheik/">LinkedIn ↗</a><button id="theme">Dark mode</button></nav>
 <main>
-<header><div><small>DATA ANALYST / RETAIL &amp; BI</small><h1>Abdul Gafur<br>Sheik<span style="color:#dc6739">.</span></h1>
-<p>I build tools that help retail teams understand sales, plan inventory and ask better questions about their data.</p>
-<a class="cta" href="#work">Explore my projects ↓</a></div>
+<header><div><small>AI ANALYST · HYDERABAD, INDIA</small>
+<h1>Sheik Abdul<br>Gafur<span style="color:#dc6739">.</span></h1>
+<p>I use Python, SQL and language models to help retail teams explore sales and plan inventory. My background spans aerospace engineering, sales analysis and process reporting.</p>
+<div class="links"><a class="cta" href="#work">Explore projects ↓</a><a href="Sheik-Abdul-Gafur.pdf" download>Download résumé (PDF)</a></div></div>
 <figure><small>NET SALES · NOVEMBER 2011</small><div class="row"><strong>£1.46M</strong><b>↑ 36.2% vs October</b></div>
 <div id="bars" role="img" aria-label="Monthly net sales from January through November 2011, rising from £558,448 to £1,456,146"><i title="£558,448" style="height:37.229866666666666%"><span>J</span></i><i title="£497,026" style="height:33.13506666666667%"><span>F</span></i><i title="£682,014" style="height:45.4676%"><span>M</span></i><i title="£492,368" style="height:32.824533333333335%"><span>A</span></i><i title="£722,094" style="height:48.1396%"><span>M</span></i><i title="£689,977" style="height:45.998466666666666%"><span>J</span></i><i title="£680,157" style="height:45.3438%"><span>J</span></i><i title="£703,511" style="height:46.900733333333335%"><span>A</span></i><i title="£1,017,597" style="height:67.8398%"><span>S</span></i><i title="£1,069,368" style="height:71.2912%"><span>O</span></i><i title="£1,456,146" style="height:97.0764%"><span>N</span></i></div>
 <figcaption>Jan–Nov 2011 · UCI Online Retail · <a href="#sales">View analysis</a></figcaption></figure></header>
 <h2 id="work">Selected projects</h2>
 <article id="retail-bi-assistant"><div><a href="images/Retail-Markets.jpg" target="_blank" rel="noopener" title="Open full-size screenshot"><img class="shot" src="images/Retail-Markets.jpg" alt="Retail BI Assistant dashboard"></a></div>
 <div><small>01 / APPLIED AI</small><h3>Retail BI Assistant</h3><p><b>Which markets led net sales outside the UK?</b> Ask in plain English, inspect the SQL and change the metric with a follow-up. I checked 54 result rows against an independent Python calculation. All 54 matched.</p><div class="tools">Python · SQL · Qwen 2.5 0.5B · RAG · Streamlit</div><div class="links"><a class="cta" href="https://cloudapppy-9wsqdutbrmv6gdzujtevjj.streamlit.app/" >Try live app ↗</a><a href="https://github.com/Abdul1528/retail-bi-assistant">GitHub ↗</a></div></div></article><article id="m5-inventory-planner"><div><a href="images/planner.png" target="_blank" rel="noopener" title="Open full-size screenshot"><img class="shot" src="images/planner.png" alt="M5 Inventory Planner dashboard"></a></div>
-<div><small>02 / INVENTORY</small><h3>M5 Inventory Planner</h3><p><b>What should a store reorder?</b> Explore stock levels and replenishment decisions across 540 store–product pairs in a simulated demo. I evaluated demand forecasts separately on the Walmart M5 dataset.</p><div class="tools">PySpark · MySQL · Forecasting · Streamlit</div><div class="links"><a class="cta" href="https://m5-inventory-planner.streamlit.app/" >Try live app ↗</a><a href="https://github.com/Abdul1528/m5-inventory-planner">GitHub ↗</a></div></div></article><article id="sales"><div><div class="views"><button aria-pressed="true">Executive</button><button aria-pressed="false">Sales</button><button aria-pressed="false">Forecast</button></div><a href="images/executive.png" target="_blank" rel="noopener" title="Open full-size screenshot"><img class="shot" src="images/executive.png" alt="Retail Sales Analytics dashboard – executive overview"></a></div>
+<div><small>02 / INVENTORY</small><h3>M5 Inventory Planner</h3><p><b>What should a store reorder?</b> Explore stock levels and replenishment decisions across 540 store–product pairs in a simulated demo. On Walmart M5 data, my moving average forecast had a weighted absolute percentage error of 38.29%.</p><div class="tools">PySpark · MySQL · Forecasting · Streamlit</div><div class="links"><a class="cta" href="https://m5-inventory-planner.streamlit.app/" >Try live app ↗</a><a href="https://github.com/Abdul1528/m5-inventory-planner">GitHub ↗</a></div></div></article><article id="sales"><div><div class="views"><button aria-pressed="true">Executive</button><button aria-pressed="false">Sales</button><button aria-pressed="false">Forecast</button></div><a href="images/executive.png" target="_blank" rel="noopener" title="Open full-size screenshot"><img class="shot" src="images/executive.png" alt="Retail Sales Analytics dashboard – executive overview"></a></div>
 <div><small>03 / BUSINESS INTELLIGENCE</small><h3>Retail Sales Analytics</h3><p><b>How did sales change across markets and months?</b> I analysed 541,909 transaction lines across 38 countries from UCI Online Retail. Switch between the overview, sales and forecast screenshots to explore the results.</p><div class="tools">Retail analytics · KPI reporting · Forecasting</div><div class="links"><a class="cta" href="images/executive.png" id="full" target="_blank" rel="noopener">Open full size ↗</a><a href="https://github.com/Abdul1528/retail-sales-analytics">GitHub ↗</a></div></div></article>
+
+<section><small>04 / AEROSPACE ENGINEERING · JAN 2023 – PRESENT</small>
+<h3>Space Debris Removal Method with Multi-Axes (DTS)</h3>
+<p>I helped design and model a system that uses lasers to track fast-moving debris in geostationary orbit. My work focused on the multi-axis tracking system and its 3D design.</p></section>
+<section id="experience"><h2>Experience</h2>
+<div class="job"><div class="row"><b>Data Analyst Intern · AiBrix</b><small>Aug 2025 – May 2026</small></div><p>Worked with the project team to analyse data for assigned projects.</p></div>
+<div class="job"><div class="row"><b>Business Development Executive &amp; Analyst · Bhanzu</b><small>Apr 2024 – Apr 2025</small></div><p>Analysed sales and customer data to identify trends in conversion rates.</p></div>
+<div class="job"><div class="row"><b>Process Analyst · Invensis Technologies</b><small>Sep 2019 – Mar 2020</small></div><p>Analysed process data and prepared reports to support operational improvements.</p></div>
+</section>
+<section id="skills"><h2>Technical skills</h2><div class="grid">
+<div><small>01 / DATA ANALYSIS</small><p>Python, SQL, Pandas, NumPy, PySpark, MySQL, Excel, Tableau and Plotly</p></div>
+<div><small>02 / APPLIED AI</small><p>Language models, retrieval-augmented generation (RAG), embeddings, semantic search and demand forecasting</p></div>
+<div><small>03 / DEVELOPMENT</small><p>FastAPI, REST APIs, Streamlit, Git, GitHub Actions, automated testing and model optimisation</p></div></div></section>
+<section><h2>Education</h2><div class="row"><b>B.Tech in Aerospace Engineering · Lovely Professional University</b><small>2020 – 2023</small></div></section>
 </main><footer><h2>Let’s talk data.</h2><a class="cta" href="https://www.linkedin.com/in/abdul-gafur-sheik/">Connect on LinkedIn ↗</a></footer>
 <script>
+const theme=document.querySelector('#theme');
+function applyTheme(dark){
+ document.documentElement.classList.toggle('dark',dark);
+ theme.textContent=dark?'Light mode':'Dark mode';
+}
+applyTheme(matchMedia('(prefers-color-scheme: dark)').matches);
+try{if(localStorage.theme)applyTheme(localStorage.theme==='dark')}catch{}
+theme.onclick=()=>{
+ const dark=!document.documentElement.classList.contains('dark');
+ applyTheme(dark);
+ try{localStorage.theme=dark?'dark':'light'}catch{}
+};
 const buttons=document.querySelectorAll('.views button');
 const photo=document.querySelector('#sales img');
 buttons.forEach(button=>button.onclick=()=>{
